@@ -25,10 +25,11 @@ The data structure in which to place this repository should be structured as fol
         ⤷ params
         ⤷ saves
         ⤷ toi1136
+    ⤷ exps
     ⤷ neptune-resonance-chains
-        ⤷ exps
         ⤷ local
             ⤷ ...
+        ⤷ params
         ...
     ⤷ stats
 
