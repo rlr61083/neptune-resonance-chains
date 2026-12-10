@@ -1,0 +1,72 @@
+## Basic Parameters
+seed = 75510
+seed_mod = 569287676
+runs = 1
+
+seed_mod_gen = True
+
+### I/O Parameters
+filename = toi1136
+filepath = ./saves/fivebody/toi1136/
+locstring = toi1136/
+
+debug = True
+printfile = True
+percentage_print = True
+outputoutput = True
+
+## Rebound Parameters
+integrator = BS 
+eps_rel = 1e-8
+eps_abs = 1e-8
+collision_type = direct
+box_size = 1000
+max_timestep = 1e0
+modf = True
+gr = True
+tcl = False
+
+## Stellar Parameters
+stellar_mass = 1.022
+stellar_radius = 0.968
+
+## Planetary Parameters
+num_planets = 11
+a_default = 0.06605251665983772
+initial_period_ratios = [1.53 2.04 1.53 1.428 1.53 32.5 1.55 1.55 1.55 1.55]
+mass_ratios = [0.17178277 0.3455066 0.45595224 0.3094031 0.47594504 0.27252318 1 1 1 1 1]
+eccentricities = [0 0 0 0 0 0 0 0 0 0 0]
+inclination_usage = True
+# inclinations = [0 0 0 0 0]
+# pomega       = [0 0 0 0 0]
+inclination_max_degrees = 1
+tau_a_inv = [0 0 0 0 0 -1 0 0 0 0 -1]
+tau_e_inv = [-400 -400 -400 -400 -400 -400 -100 -100 -100 -100 -100]
+
+## Planetesimal Parameters
+num_asteroids = 15
+f_planetesimal_mass = 0.02
+edge_scale = 1.2
+max_e_planetesimal = 0.05
+max_i_planetesimal = 0.01
+
+asteroid_inner_index = 7
+
+## Resonance Parameters
+desired_resonance_int   = [2 1 2 5 2 1 2 2 2 4]
+desired_resonance_order = [1 1 1 2 1 3 1 1 1 1]
+
+## Staging Parameters
+tau_factor = 1
+tau_exp_cutoff_timescale = 0.1
+
+num_stages = 5
+N_stages = [1000 1000 1000 1000 10000]
+N_read   = [20 20 20 20 200]
+stage_times = [1e5 1e5 1e5 1e6 1e7]
+staging_functions_initial = [1 2 9 7 7]
+staging_functions_bysteps = [0 0 0 7 7]
+
+load_sim = True
+sim_folder = s4
+sim_number = -1

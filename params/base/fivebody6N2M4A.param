@@ -1,0 +1,72 @@
+## Basic Parameters
+seed = 4748387
+seed_mod = 290
+runs = 1
+
+seed_mod_gen = True
+
+## I/O Parameters
+filename = 6n2m4a
+filepath = ./saves/fivebody/6n2m4a/
+locstring = f56n2m4a/
+
+debug = True
+printfile = True
+percentage_print = True
+outputoutput = True
+
+## Rebound Parameters
+integrator = ias15 
+eps_rel = 1e-8
+eps_abs = 1e-8
+max_timestep = 1e-1
+box_size = 100000
+modf = True
+gr = False
+tcl = False
+
+## Stellar Parameters
+stellar_mass = 1
+
+## Planetary Parameters
+num_planets = 5
+a_default = 4
+initial_period_ratios = [1.55 1.55 1.55 1.55]
+mass_ratios = [1 1 1 1 1]
+eccentricities = [0 0 0 0 0]
+inclination_usage = True
+# inclinations = [0 0 0 0 0]
+# pomega       = [0 0 0 0 0]
+inclination_max_degrees = 1
+tau_a_inv = [0 0 0 0 -1]
+tau_e_inv = [-100 -100 -100 -100 -100]
+
+## Planetesimal Parameters
+num_asteroids = 30
+f_planetesimal_mass = 0.02
+edge_scale = 1.2
+max_e_planetesimal = 0.05
+max_i_planetesimal = 0.01
+
+## Resonance Parameters
+desired_resonance_int = 2
+desired_resonance_order = 1
+
+## Staging Parameters
+tau_factor = 1
+tau_exp_cutoff_timescale = 0.3333
+
+num_stages = 5
+N_output_extra = 10000
+N_stages = [1000 1000 1000 1000 6000]
+N_read   = [100 100 100 100 600]
+stage_times = [4e6 1e6 2e6 1e8 3e9]
+staging_functions_initial = [1 0 5 4 4]
+staging_functions_bysteps = [0 2 0 11 11]
+
+walltime = 300
+fine_timestep_control = 100
+
+load_sim = True
+sim_folder = s1
+sim_number = -1
