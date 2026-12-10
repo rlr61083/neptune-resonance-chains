@@ -13,7 +13,7 @@ pip install numpy scipy astropy matplotlib colorcet matplotlib-label-lines "rebo
 Note the requirement of ```rebound``` < v5.0.0; changes to how particle hashes are treated render this code incompatible with more recent versions of ```rebound```.
 
 ### Installation Instructions
-This repository can be downloaded from archived versions at Zenodo (LINK) or in limited form with current versions on GitHub here (https://github.com/rlr61083/neptune-resonance-chains.git). 
+This repository can be downloaded from archived versions at Zenodo (10.5281/zenodo.25055960) or in limited form with current versions on GitHub here (https://github.com/rlr61083/neptune-resonance-chains.git). 
 
 The data structure in which to place this repository should be structured as follows:
 ```
